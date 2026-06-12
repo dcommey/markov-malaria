@@ -1,0 +1,22 @@
+# Target-Journal Literature Download Manifest
+
+- **Space-time cluster detection techniques for infectious diseases: A systematic review** (`lan_delmelle_2023_space_time_cluster_review`): `blocked_or_failed` -> `papers/target_journal/lan_delmelle_2023_space_time_cluster_review.pdf`
+  - Citation note: Spatial and Spatio-temporal Epidemiology, 44, 100563
+  - DOI: 10.1016/j.sste.2022.100563
+  - Source: https://www.sciencedirect.com/science/article/pii/S1877584522000867/pdfft?isDTMRedir=true&download=true
+  - Detail: CalledProcessError(56, ['curl', '-L', '-s', '--fail', '-o', '<HOME>/Documents/dev/markov-malaria/papers/target_journal/lan_delmelle_2023_space_time_cluster_review.pdf.tmp', 'https://www.sciencedirect.com/science/article/pii/S1877584522000867/pdfft?isDTMRedir=true&download=true'])
+- **A spatial hierarchical model for integrating and bias-correcting data from passive and active disease surveillance systems** (`li_2020_surveillance_bias_spatial_hierarchical`): `blocked_non_pdf` -> `papers/target_journal/li_2020_surveillance_bias_spatial_hierarchical.pdf`
+  - Citation note: Spatial and Spatio-temporal Epidemiology, 35, 100341
+  - DOI: 10.1016/j.sste.2020.100341
+  - Source: https://pmc.ncbi.nlm.nih.gov/articles/PMC7704115/pdf/nihms-1646799.pdf
+  - Detail: download did not produce PDF; saved fallback at papers/target_journal/li_2020_surveillance_bias_spatial_hierarchical.pdf.blocked.html
+- **Malaria temporal dynamic clustering for surveillance and intervention planning** (`legendre_2023_malaria_temporal_dynamic_clustering`): `exists` -> `papers/target_journal/legendre_2023_malaria_temporal_dynamic_clustering.pdf`
+  - Citation note: Epidemics, 43, 100682
+  - DOI: 10.1016/j.epidem.2023.100682
+  - Source: https://media.malariaworld.org/Malaria_temporal_dynamic_clustering_for_surveillance_and_intervention_planning_c3110ec8a3.pdf
+  - Detail: 831588 bytes
+- **Bayesian spatio-temporal modelling for infectious disease outbreak detection** (`adeoye_2026_bayesian_outbreak_detection`): `downloaded` -> `papers/target_journal/adeoye_2026_bayesian_outbreak_detection.pdf`
+  - Citation note: Epidemics, 54, 100879
+  - DOI: 10.1016/j.epidem.2025.100879
+  - Source: https://wrap.warwick.ac.uk/id/eprint/195701/1/1-s2.0-S1755436525000672-main.pdf
+  - Detail: 3380597 bytes

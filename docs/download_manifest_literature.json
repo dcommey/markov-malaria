@@ -1,0 +1,69 @@
+{
+  "created_by": "scripts/download_literature.py",
+  "items": [
+    {
+      "key": "malariaatlas_r_package_2018",
+      "title": "malariaAtlas: an R interface to global malariometric data hosted by the Malaria Atlas Project",
+      "url": "https://malariajournal.biomedcentral.com/counter/pdf/10.1186/s12936-018-2500-5.pdf",
+      "path": "papers/articles/malariaatlas_r_package_2018.pdf",
+      "status": "exists",
+      "detail": "3486587 bytes"
+    },
+    {
+      "key": "spatiotemporal_heterogeneity_ghana_2017",
+      "title": "Spatio-temporal heterogeneity of malaria morbidity in Ghana: analysis of routine health facility data",
+      "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0191707&type=printable",
+      "path": "papers/articles/spatiotemporal_heterogeneity_ghana_2017.pdf",
+      "status": "exists",
+      "detail": "2600723 bytes"
+    },
+    {
+      "key": "greater_accra_bayesian_spatiotemporal_2021",
+      "title": "A Bayesian Spatio-Temporal Analysis of Malaria in the Greater Accra Region of Ghana from 2015 to 2019",
+      "url": "https://ugspace.ug.edu.gh/bitstreams/91e47f24-264e-4395-88ed-91228b8a064b/download",
+      "path": "papers/articles/greater_accra_bayesian_spatiotemporal_2021.pdf",
+      "status": "exists",
+      "detail": "1817877 bytes"
+    },
+    {
+      "key": "climate_driven_malaria_variability_ghana_2017",
+      "title": "Assessing Climate Driven Malaria Variability in Ghana Using a Regional Scale Dynamical Model",
+      "url": "https://www.mdpi.com/2225-1154/5/1/20/pdf",
+      "path": "papers/articles/climate_driven_malaria_variability_ghana_2017.pdf",
+      "status": "blocked_non_pdf",
+      "detail": "publisher blocked automated PDF download; saved fallback at papers/articles/climate_driven_malaria_variability_ghana_2017.pdf.blocked.html; curl detail: CalledProcessError(56, ['curl', '-L', '-s', '--fail', '-o', '<HOME>/Documents/dev/markov-malaria/papers/articles/climate_driven_malaria_variability_ghana_2017.pdf.tmp', 'https://www.mdpi.com/2225-1154/5/1/20/pdf'])"
+    },
+    {
+      "key": "prevalence_bednet_ghana_dhs_mis_2023",
+      "title": "Prevalence of malaria infection and the impact of mosquito bed net distribution among children aged 6-59 months in Ghana",
+      "url": "https://media.malariaworld.org/Prevalence_of_malaria_infection_and_the_impact_of_mosquito_bed_net_distribution_among_children_aged_6_59_months_in_Ghana_Evidence_from_the_Ghana_demographic_health_and_malarial_indicator_surveys_98b7ff8835.pdf",
+      "path": "papers/articles/prevalence_bednet_ghana_dhs_mis_2023.pdf",
+      "status": "exists",
+      "detail": "448565 bytes"
+    },
+    {
+      "key": "underfive_spatiotemporal_risk_ghana_2016_2021",
+      "title": "Modelling spatiotemporal variation in under-five malaria risk in Ghana in 2016-2021",
+      "url": "https://malariajournal.biomedcentral.com/counter/pdf/10.1186/s12936-024-04918-x.pdf",
+      "path": "papers/articles/underfive_spatiotemporal_risk_ghana_2016_2021.pdf",
+      "status": "exists",
+      "detail": "3105479 bytes"
+    },
+    {
+      "key": "wash_malaria_ghana_dhs_2022_2026",
+      "title": "Household characteristics, WASH and malaria prevalence among children aged 6-59 months in Ghana",
+      "url": "https://malariajournal.biomedcentral.com/counter/pdf/10.1186/s12936-026-05815-1.pdf",
+      "path": "papers/articles/wash_malaria_ghana_dhs_2022_2026.pdf",
+      "status": "exists",
+      "detail": "993427 bytes"
+    },
+    {
+      "key": "bayesian_hotspot_mapping_ghana_2026_preprint",
+      "title": "Bayesian Spatio-Temporal Modeling and Hotspot Mapping of Malaria Risk in Ghana",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.05.19.26353586v1.full.pdf",
+      "path": "papers/articles/bayesian_hotspot_mapping_ghana_2026_preprint.pdf",
+      "status": "exists",
+      "detail": "294165 bytes"
+    }
+  ]
+}

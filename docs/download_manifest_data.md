@@ -1,0 +1,86 @@
+# Data Download Manifest
+
+- **dhs_ghana_malaria_indicators**: `exists` -> `data/raw/dhs_api/ghana_malaria_indicators_all.json`
+  - Source: https://api.dhsprogram.com/rest/dhs/data?indicatorIds=ML_PMAL_C_RDT%2CML_PMAL_C_MSY%2CML_PMAL_C_RDL%2CML_PMAL_C_RDU%2CML_PMAL_C_MSL%2CML_PMAL_C_MSU%2CML_PMAL_C_NMR%2CML_PMAL_C_NMM%2CML_CMLT_C_RDT%2CML_CMLT_C_MSY%2CML_NETC_C_ITN%2CML_NETP_H_IT2%2CML_HEMO_C_HL8&countryIds=GH&breakdown=all&f=json&perpage=5000
+  - Detail: 1304367 bytes; records=1994
+- **dhs_ghana_dataset_catalog**: `exists` -> `data/raw/dhs_api/ghana_datasets.json`
+  - Source: https://api.dhsprogram.com/rest/dhs/datasets?countryIds=GH&f=json&perpage=5000
+  - Detail: 135785 bytes; records=392
+- **dhs_ghana_survey_catalog**: `exists` -> `data/raw/dhs_api/ghana_surveys.json`
+  - Source: https://api.dhsprogram.com/rest/dhs/surveys?countryIds=GH&f=json&perpage=5000
+  - Detail: 7141 bytes; records=9
+- **dhs_indicator_csv**: `created` -> `data/raw/dhs_api/ghana_malaria_indicators_all.csv`
+  - Source: <HOME>/Documents/dev/markov-malaria/data/raw/dhs_api/ghana_malaria_indicators_all.json
+  - Detail: 1994 rows
+- **ghana_mis_2016_final_report**: `exists` -> `papers/reports/ghana_mis_2016_final_report.pdf`
+  - Source: https://www.dhsprogram.com/pubs/pdf/MIS26/MIS26.pdf
+  - Detail: 7728247 bytes
+- **ghana_mis_2019_final_report**: `exists` -> `papers/reports/ghana_mis_2019_final_report.pdf`
+  - Source: https://www.dhsprogram.com/pubs/pdf/MIS35/MIS35.pdf
+  - Detail: 2929886 bytes
+- **ghana_dhs_2022_final_report_dhs**: `exists` -> `papers/reports/ghana_dhs_2022_final_report_dhs.pdf`
+  - Source: https://www.dhsprogram.com/pubs/pdf/FR387/FR387.pdf
+  - Detail: 12820978 bytes
+- **ghana_dhs_2022_summary_report**: `exists` -> `papers/reports/ghana_dhs_2022_summary_report.pdf`
+  - Source: https://www.dhsprogram.com/pubs/pdf/SR283/SR283.pdf
+  - Detail: 16699621 bytes
+- **ghana_2024_who_malaria_country_profile**: `exists` -> `papers/reports/ghana_2024_who_malaria_country_profile.pdf`
+  - Source: https://cdn.who.int/media/docs/default-source/country-profiles/malaria/malaria-2024-gha.pdf?download=true&sfvrsn=61ea8c0b_4
+  - Detail: 817560 bytes
+- **ghana_nmep_strategic_plan_2024_2028**: `exists` -> `papers/reports/ghana_nmep_strategic_plan_2024_2028.pdf`
+  - Source: https://extranet.who.int/cpcd/sites/default/files/public_file_repository/GHA_Ghana_National-Malaria-Elimination-Plan_2024-2028.pdf
+  - Detail: 9401202 bytes
+- **who_wmr_2025_annexes_page**: `exists` -> `data/raw/who/world_malaria_report_2025_annexes_page.html`
+  - Source: https://www.who.int/publications/m/item/annexes-world-malaria-report-2025
+  - Detail: 88925 bytes
+- **who_wmr_2025_annex_01**: `exists` -> `data/raw/who/wmr2025_annex_2.xlsx`
+  - Source: https://cdn.who.int/media/docs/default-source/malaria/world-malaria-reports/wmr2025_annex_2.xlsx?sfvrsn=f6fe9745_4
+  - Detail: 54216 bytes
+- **who_wmr_2025_annex_02**: `exists` -> `data/raw/who/wmr2025_annex_4a.xlsx`
+  - Source: https://cdn.who.int/media/docs/default-source/malaria/world-malaria-reports/wmr2025_annex_4a.xlsx?sfvrsn=3f361633_2
+  - Detail: 27089 bytes
+- **who_wmr_2025_annex_03**: `exists` -> `data/raw/who/wmr2025_annex_4b.xlsx`
+  - Source: https://cdn.who.int/media/docs/default-source/malaria/world-malaria-reports/wmr2025_annex_4b.xlsx?sfvrsn=fb43a55d_4
+  - Detail: 17871 bytes
+- **who_wmr_2025_annex_04**: `exists` -> `data/raw/who/wmr2025_annex_4ca.xlsx`
+  - Source: https://cdn.who.int/media/docs/default-source/malaria/world-malaria-reports/wmr2025_annex_4ca.xlsx?sfvrsn=af916764_4
+  - Detail: 40339 bytes
+- **who_wmr_2025_annex_05**: `exists` -> `data/raw/who/wmr2025_annex_4cb.xlsx`
+  - Source: https://cdn.who.int/media/docs/default-source/malaria/world-malaria-reports/wmr2025_annex_4cb.xlsx?sfvrsn=94b31a41_4
+  - Detail: 54993 bytes
+- **who_wmr_2025_annex_06**: `exists` -> `data/raw/who/wmr2025_annex_4d.xlsx`
+  - Source: https://cdn.who.int/media/docs/default-source/malaria/world-malaria-reports/wmr2025_annex_4d.xlsx?sfvrsn=720a7eff_4
+  - Detail: 11729 bytes
+- **who_wmr_2025_annex_07**: `exists` -> `data/raw/who/wmr2025_annex_4e.xlsx`
+  - Source: https://cdn.who.int/media/docs/default-source/malaria/world-malaria-reports/wmr2025_annex_4e.xlsx?sfvrsn=9f26048d_4
+  - Detail: 15364 bytes
+- **who_wmr_2025_annex_08**: `exists` -> `data/raw/who/wmr2025_annex_4f.xlsx`
+  - Source: https://cdn.who.int/media/docs/default-source/malaria/world-malaria-reports/wmr2025_annex_4f.xlsx?sfvrsn=d74802d_4
+  - Detail: 157111 bytes
+- **who_wmr_2025_annex_09**: `exists` -> `data/raw/who/wmr2025_annex_4g.xlsx`
+  - Source: https://cdn.who.int/media/docs/default-source/malaria/world-malaria-reports/wmr2025_annex_4g.xlsx?sfvrsn=77f12a71_6
+  - Detail: 330039 bytes
+- **who_wmr_2025_annex_10**: `exists` -> `data/raw/who/wmr2025_annex_4h.xlsx`
+  - Source: https://cdn.who.int/media/docs/default-source/malaria/world-malaria-reports/wmr2025_annex_4h.xlsx?sfvrsn=723cb792_4
+  - Detail: 804297 bytes
+- **who_wmr_2025_annex_11**: `exists` -> `data/raw/who/wmr2025_annex_4i.xlsx`
+  - Source: https://cdn.who.int/media/docs/default-source/malaria/world-malaria-reports/wmr2025_annex_4i.xlsx?sfvrsn=bab48338_4
+  - Detail: 52945 bytes
+- **who_wmr_2025_annex_12**: `exists` -> `data/raw/who/wmr2025_annex_4j.xlsx`
+  - Source: https://cdn.who.int/media/docs/default-source/malaria/world-malaria-reports/wmr2025_annex_4j.xlsx?sfvrsn=d0026327_5
+  - Detail: 833417 bytes
+- **who_wmr_2025_annex_13**: `exists` -> `data/raw/who/wmr2025_annex_4k.xlsx`
+  - Source: https://cdn.who.int/media/docs/default-source/malaria/world-malaria-reports/wmr2025_annex_4k.xlsx?sfvrsn=9e4da46c_5
+  - Detail: 636124 bytes
+- **who_wmr_2025_annex_14**: `exists` -> `data/raw/who/wmr2025_annex_4l.xlsx`
+  - Source: https://cdn.who.int/media/docs/default-source/malaria/world-malaria-reports/wmr2025_annex_4l.xlsx?sfvrsn=e52a459f_4
+  - Detail: 93592 bytes
+- **mendeley_indicators_data_landing_page**: `exists` -> `data/raw/mendeley/r3c3cr7x6g_landing_page.html`
+  - Source: https://data.mendeley.com/datasets/r3c3cr7x6g/1
+  - Detail: 104694 bytes
+- **mendeley_indicators_data_zip**: `requires_auth_or_manual` -> `data/raw/mendeley/r3c3cr7x6g_indicators_data.zip`
+  - Source: https://api.data.mendeley.com/datasets/r3c3cr7x6g/zip/file_downloaded
+  - Detail: Mendeley API returned 401; use the landing page Download All button or authenticated API.
+- **mendeley_indicators_data_manual_csv**: `manual_file_present` -> `data/raw/mendeley/indicators_dataset.csv`
+  - Source: https://data.mendeley.com/datasets/r3c3cr7x6g/1
+  - Detail: 9684 bytes

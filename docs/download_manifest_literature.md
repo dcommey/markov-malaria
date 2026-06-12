@@ -1,0 +1,26 @@
+# Literature Download Manifest
+
+- **malariaAtlas: an R interface to global malariometric data hosted by the Malaria Atlas Project** (`malariaatlas_r_package_2018`): `exists` -> `papers/articles/malariaatlas_r_package_2018.pdf`
+  - Source: https://malariajournal.biomedcentral.com/counter/pdf/10.1186/s12936-018-2500-5.pdf
+  - Detail: 3486587 bytes
+- **Spatio-temporal heterogeneity of malaria morbidity in Ghana: analysis of routine health facility data** (`spatiotemporal_heterogeneity_ghana_2017`): `exists` -> `papers/articles/spatiotemporal_heterogeneity_ghana_2017.pdf`
+  - Source: https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0191707&type=printable
+  - Detail: 2600723 bytes
+- **A Bayesian Spatio-Temporal Analysis of Malaria in the Greater Accra Region of Ghana from 2015 to 2019** (`greater_accra_bayesian_spatiotemporal_2021`): `exists` -> `papers/articles/greater_accra_bayesian_spatiotemporal_2021.pdf`
+  - Source: https://ugspace.ug.edu.gh/bitstreams/91e47f24-264e-4395-88ed-91228b8a064b/download
+  - Detail: 1817877 bytes
+- **Assessing Climate Driven Malaria Variability in Ghana Using a Regional Scale Dynamical Model** (`climate_driven_malaria_variability_ghana_2017`): `blocked_non_pdf` -> `papers/articles/climate_driven_malaria_variability_ghana_2017.pdf`
+  - Source: https://www.mdpi.com/2225-1154/5/1/20/pdf
+  - Detail: publisher blocked automated PDF download; saved fallback at papers/articles/climate_driven_malaria_variability_ghana_2017.pdf.blocked.html; curl detail: CalledProcessError(56, ['curl', '-L', '-s', '--fail', '-o', '<HOME>/Documents/dev/markov-malaria/papers/articles/climate_driven_malaria_variability_ghana_2017.pdf.tmp', 'https://www.mdpi.com/2225-1154/5/1/20/pdf'])
+- **Prevalence of malaria infection and the impact of mosquito bed net distribution among children aged 6-59 months in Ghana** (`prevalence_bednet_ghana_dhs_mis_2023`): `exists` -> `papers/articles/prevalence_bednet_ghana_dhs_mis_2023.pdf`
+  - Source: https://media.malariaworld.org/Prevalence_of_malaria_infection_and_the_impact_of_mosquito_bed_net_distribution_among_children_aged_6_59_months_in_Ghana_Evidence_from_the_Ghana_demographic_health_and_malarial_indicator_surveys_98b7ff8835.pdf
+  - Detail: 448565 bytes
+- **Modelling spatiotemporal variation in under-five malaria risk in Ghana in 2016-2021** (`underfive_spatiotemporal_risk_ghana_2016_2021`): `exists` -> `papers/articles/underfive_spatiotemporal_risk_ghana_2016_2021.pdf`
+  - Source: https://malariajournal.biomedcentral.com/counter/pdf/10.1186/s12936-024-04918-x.pdf
+  - Detail: 3105479 bytes
+- **Household characteristics, WASH and malaria prevalence among children aged 6-59 months in Ghana** (`wash_malaria_ghana_dhs_2022_2026`): `exists` -> `papers/articles/wash_malaria_ghana_dhs_2022_2026.pdf`
+  - Source: https://malariajournal.biomedcentral.com/counter/pdf/10.1186/s12936-026-05815-1.pdf
+  - Detail: 993427 bytes
+- **Bayesian Spatio-Temporal Modeling and Hotspot Mapping of Malaria Risk in Ghana** (`bayesian_hotspot_mapping_ghana_2026_preprint`): `exists` -> `papers/articles/bayesian_hotspot_mapping_ghana_2026_preprint.pdf`
+  - Source: https://www.medrxiv.org/content/10.64898/2026.05.19.26353586v1.full.pdf
+  - Detail: 294165 bytes

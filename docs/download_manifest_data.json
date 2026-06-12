@@ -1,0 +1,201 @@
+{
+  "created_by": "scripts/download_data.py",
+  "results": [
+    {
+      "name": "dhs_ghana_malaria_indicators",
+      "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=ML_PMAL_C_RDT%2CML_PMAL_C_MSY%2CML_PMAL_C_RDL%2CML_PMAL_C_RDU%2CML_PMAL_C_MSL%2CML_PMAL_C_MSU%2CML_PMAL_C_NMR%2CML_PMAL_C_NMM%2CML_CMLT_C_RDT%2CML_CMLT_C_MSY%2CML_NETC_C_ITN%2CML_NETP_H_IT2%2CML_HEMO_C_HL8&countryIds=GH&breakdown=all&f=json&perpage=5000",
+      "path": "data/raw/dhs_api/ghana_malaria_indicators_all.json",
+      "status": "exists",
+      "detail": "1304367 bytes; records=1994"
+    },
+    {
+      "name": "dhs_ghana_dataset_catalog",
+      "url": "https://api.dhsprogram.com/rest/dhs/datasets?countryIds=GH&f=json&perpage=5000",
+      "path": "data/raw/dhs_api/ghana_datasets.json",
+      "status": "exists",
+      "detail": "135785 bytes; records=392"
+    },
+    {
+      "name": "dhs_ghana_survey_catalog",
+      "url": "https://api.dhsprogram.com/rest/dhs/surveys?countryIds=GH&f=json&perpage=5000",
+      "path": "data/raw/dhs_api/ghana_surveys.json",
+      "status": "exists",
+      "detail": "7141 bytes; records=9"
+    },
+    {
+      "name": "dhs_indicator_csv",
+      "url": "<HOME>/Documents/dev/markov-malaria/data/raw/dhs_api/ghana_malaria_indicators_all.json",
+      "path": "data/raw/dhs_api/ghana_malaria_indicators_all.csv",
+      "status": "created",
+      "detail": "1994 rows"
+    },
+    {
+      "name": "ghana_mis_2016_final_report",
+      "url": "https://www.dhsprogram.com/pubs/pdf/MIS26/MIS26.pdf",
+      "path": "papers/reports/ghana_mis_2016_final_report.pdf",
+      "status": "exists",
+      "detail": "7728247 bytes"
+    },
+    {
+      "name": "ghana_mis_2019_final_report",
+      "url": "https://www.dhsprogram.com/pubs/pdf/MIS35/MIS35.pdf",
+      "path": "papers/reports/ghana_mis_2019_final_report.pdf",
+      "status": "exists",
+      "detail": "2929886 bytes"
+    },
+    {
+      "name": "ghana_dhs_2022_final_report_dhs",
+      "url": "https://www.dhsprogram.com/pubs/pdf/FR387/FR387.pdf",
+      "path": "papers/reports/ghana_dhs_2022_final_report_dhs.pdf",
+      "status": "exists",
+      "detail": "12820978 bytes"
+    },
+    {
+      "name": "ghana_dhs_2022_summary_report",
+      "url": "https://www.dhsprogram.com/pubs/pdf/SR283/SR283.pdf",
+      "path": "papers/reports/ghana_dhs_2022_summary_report.pdf",
+      "status": "exists",
+      "detail": "16699621 bytes"
+    },
+    {
+      "name": "ghana_2024_who_malaria_country_profile",
+      "url": "https://cdn.who.int/media/docs/default-source/country-profiles/malaria/malaria-2024-gha.pdf?download=true&sfvrsn=61ea8c0b_4",
+      "path": "papers/reports/ghana_2024_who_malaria_country_profile.pdf",
+      "status": "exists",
+      "detail": "817560 bytes"
+    },
+    {
+      "name": "ghana_nmep_strategic_plan_2024_2028",
+      "url": "https://extranet.who.int/cpcd/sites/default/files/public_file_repository/GHA_Ghana_National-Malaria-Elimination-Plan_2024-2028.pdf",
+      "path": "papers/reports/ghana_nmep_strategic_plan_2024_2028.pdf",
+      "status": "exists",
+      "detail": "9401202 bytes"
+    },
+    {
+      "name": "who_wmr_2025_annexes_page",
+      "url": "https://www.who.int/publications/m/item/annexes-world-malaria-report-2025",
+      "path": "data/raw/who/world_malaria_report_2025_annexes_page.html",
+      "status": "exists",
+      "detail": "88925 bytes"
+    },
+    {
+      "name": "who_wmr_2025_annex_01",
+      "url": "https://cdn.who.int/media/docs/default-source/malaria/world-malaria-reports/wmr2025_annex_2.xlsx?sfvrsn=f6fe9745_4",
+      "path": "data/raw/who/wmr2025_annex_2.xlsx",
+      "status": "exists",
+      "detail": "54216 bytes"
+    },
+    {
+      "name": "who_wmr_2025_annex_02",
+      "url": "https://cdn.who.int/media/docs/default-source/malaria/world-malaria-reports/wmr2025_annex_4a.xlsx?sfvrsn=3f361633_2",
+      "path": "data/raw/who/wmr2025_annex_4a.xlsx",
+      "status": "exists",
+      "detail": "27089 bytes"
+    },
+    {
+      "name": "who_wmr_2025_annex_03",
+      "url": "https://cdn.who.int/media/docs/default-source/malaria/world-malaria-reports/wmr2025_annex_4b.xlsx?sfvrsn=fb43a55d_4",
+      "path": "data/raw/who/wmr2025_annex_4b.xlsx",
+      "status": "exists",
+      "detail": "17871 bytes"
+    },
+    {
+      "name": "who_wmr_2025_annex_04",
+      "url": "https://cdn.who.int/media/docs/default-source/malaria/world-malaria-reports/wmr2025_annex_4ca.xlsx?sfvrsn=af916764_4",
+      "path": "data/raw/who/wmr2025_annex_4ca.xlsx",
+      "status": "exists",
+      "detail": "40339 bytes"
+    },
+    {
+      "name": "who_wmr_2025_annex_05",
+      "url": "https://cdn.who.int/media/docs/default-source/malaria/world-malaria-reports/wmr2025_annex_4cb.xlsx?sfvrsn=94b31a41_4",
+      "path": "data/raw/who/wmr2025_annex_4cb.xlsx",
+      "status": "exists",
+      "detail": "54993 bytes"
+    },
+    {
+      "name": "who_wmr_2025_annex_06",
+      "url": "https://cdn.who.int/media/docs/default-source/malaria/world-malaria-reports/wmr2025_annex_4d.xlsx?sfvrsn=720a7eff_4",
+      "path": "data/raw/who/wmr2025_annex_4d.xlsx",
+      "status": "exists",
+      "detail": "11729 bytes"
+    },
+    {
+      "name": "who_wmr_2025_annex_07",
+      "url": "https://cdn.who.int/media/docs/default-source/malaria/world-malaria-reports/wmr2025_annex_4e.xlsx?sfvrsn=9f26048d_4",
+      "path": "data/raw/who/wmr2025_annex_4e.xlsx",
+      "status": "exists",
+      "detail": "15364 bytes"
+    },
+    {
+      "name": "who_wmr_2025_annex_08",
+      "url": "https://cdn.who.int/media/docs/default-source/malaria/world-malaria-reports/wmr2025_annex_4f.xlsx?sfvrsn=d74802d_4",
+      "path": "data/raw/who/wmr2025_annex_4f.xlsx",
+      "status": "exists",
+      "detail": "157111 bytes"
+    },
+    {
+      "name": "who_wmr_2025_annex_09",
+      "url": "https://cdn.who.int/media/docs/default-source/malaria/world-malaria-reports/wmr2025_annex_4g.xlsx?sfvrsn=77f12a71_6",
+      "path": "data/raw/who/wmr2025_annex_4g.xlsx",
+      "status": "exists",
+      "detail": "330039 bytes"
+    },
+    {
+      "name": "who_wmr_2025_annex_10",
+      "url": "https://cdn.who.int/media/docs/default-source/malaria/world-malaria-reports/wmr2025_annex_4h.xlsx?sfvrsn=723cb792_4",
+      "path": "data/raw/who/wmr2025_annex_4h.xlsx",
+      "status": "exists",
+      "detail": "804297 bytes"
+    },
+    {
+      "name": "who_wmr_2025_annex_11",
+      "url": "https://cdn.who.int/media/docs/default-source/malaria/world-malaria-reports/wmr2025_annex_4i.xlsx?sfvrsn=bab48338_4",
+      "path": "data/raw/who/wmr2025_annex_4i.xlsx",
+      "status": "exists",
+      "detail": "52945 bytes"
+    },
+    {
+      "name": "who_wmr_2025_annex_12",
+      "url": "https://cdn.who.int/media/docs/default-source/malaria/world-malaria-reports/wmr2025_annex_4j.xlsx?sfvrsn=d0026327_5",
+      "path": "data/raw/who/wmr2025_annex_4j.xlsx",
+      "status": "exists",
+      "detail": "833417 bytes"
+    },
+    {
+      "name": "who_wmr_2025_annex_13",
+      "url": "https://cdn.who.int/media/docs/default-source/malaria/world-malaria-reports/wmr2025_annex_4k.xlsx?sfvrsn=9e4da46c_5",
+      "path": "data/raw/who/wmr2025_annex_4k.xlsx",
+      "status": "exists",
+      "detail": "636124 bytes"
+    },
+    {
+      "name": "who_wmr_2025_annex_14",
+      "url": "https://cdn.who.int/media/docs/default-source/malaria/world-malaria-reports/wmr2025_annex_4l.xlsx?sfvrsn=e52a459f_4",
+      "path": "data/raw/who/wmr2025_annex_4l.xlsx",
+      "status": "exists",
+      "detail": "93592 bytes"
+    },
+    {
+      "name": "mendeley_indicators_data_landing_page",
+      "url": "https://data.mendeley.com/datasets/r3c3cr7x6g/1",
+      "path": "data/raw/mendeley/r3c3cr7x6g_landing_page.html",
+      "status": "exists",
+      "detail": "104694 bytes"
+    },
+    {
+      "name": "mendeley_indicators_data_zip",
+      "url": "https://api.data.mendeley.com/datasets/r3c3cr7x6g/zip/file_downloaded",
+      "path": "data/raw/mendeley/r3c3cr7x6g_indicators_data.zip",
+      "status": "requires_auth_or_manual",
+      "detail": "Mendeley API returned 401; use the landing page Download All button or authenticated API."
+    },
+    {
+      "name": "mendeley_indicators_data_manual_csv",
+      "url": "https://data.mendeley.com/datasets/r3c3cr7x6g/1",
+      "path": "data/raw/mendeley/indicators_dataset.csv",
+      "status": "manual_file_present",
+      "detail": "9684 bytes"
+    }
+  ]
+}
